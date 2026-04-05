@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Test / lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Output gerado pela ferramenta
+claude-import/
+
+# Chaves e variáveis de ambiente
+.env
+.env.*
+
+# Exports de conversas (não versionar dados pessoais)
+*.json
+!pyproject.toml
+
+# Claude Code (configuração local)
+.claude/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*~
